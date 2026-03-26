@@ -94,7 +94,6 @@ body{
   transition: transform 0.2s ease;
 }
 
-/* the moving shadow/light */
 .navbar-button::before {
   content: "";
   position: absolute;
@@ -111,7 +110,6 @@ body{
   transform: skewX(-20deg);
 }
 
-/* animate on hover */
 .navbar-button:hover::before {
   animation: shine 0.75s ease;
 }
